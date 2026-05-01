@@ -3,6 +3,7 @@ backend/venv/
 backend/__pycache__/
 backend/*.pyc
 backend/temp/
+backend/calibration_images/
 
 # Node / Frontend
 frontend/node_modules/
